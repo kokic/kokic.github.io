@@ -23,7 +23,7 @@
   integrity: "sha384-Pe2JWbaShhSRT0SESJ9XLPeAsi4yrNi7r/CiH0Coq7giBjK5a6Ae7XcybE8rNlQP",
   crossorigin: "anonymous",
 )
-#html.script("\n" + ```js
+#html.script(```js
   document.addEventListener("DOMContentLoaded", function () {
     renderMathInElement(document.body, {
       delimiters: [
@@ -38,4 +38,4 @@
       minRuleThickness: 0.05,
     });
   });
-```.text + "\n")
+```.text)
