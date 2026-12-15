@@ -20,6 +20,7 @@
 
 body {
   --link-color: #0745ad;
+  --deep-red: #962e35;
   display: flex;
   justify-content: center;
   font-family: KaTeX_Main, serif;
@@ -71,10 +72,10 @@ a {
 
 @media (prefers-color-scheme: dark) {
   body {
-    color: white;
-    background-color: #1e1e2e;
-
-    --link-color: #316cd1;
+    color: #cccccc;
+    background-color: #282c34;
+    --link-color: #d3c6b1;
+    --deep-red: #cf7e84;
   }
 }
 
