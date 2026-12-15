@@ -118,7 +118,7 @@
     [The Full-Degree Conjecture for Hölder–Kantorovich Constants],
     hyphen: [],
     [],
-    url: "10.5281/zenodo.25228220",
+    url: "doi.org/10.5281/zenodo.25228220",
     date: "December 15, 2026",
   )[
     Let #tex(`$C_p (r)$`) be the sharp constant in the Cassels form of the reverse Hölder inequality, where #tex(`$r>1$`) is the ratio of the endpoints. For integral #tex(`$p \ge 3$`) and rational #tex(`$r$`), we conjecture that #tex(`$C_p (r)$`) has degree #tex(`$p$`) over #tex(`$\mathbb Q$`).
